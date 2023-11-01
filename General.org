@@ -37,7 +37,7 @@
 * Related links
 - [[https://github.com/Artawower/orgnote-backend][Org Note backend]] 
 - [[https://github.com/Artawower/orgnote-client][Org Note client]]
-- [[https://github.com/Artawower/orgnote-publisher][CLI tool for notes synchronisation]]
+- [[https://github.com/Artawower/orgnote-cli][CLI tool for notes synchronisation]]
 - [[https://github.com/Artawower/web-roam.el][Emacs package for note publishing.]] 
 - [[https://github.com/Artawower/org-mode-ast][Typescript abstract syntax tree for org mode.]] 
 - [[https://en.wikipedia.org/wiki/Zettelkasten][About Zettelkasten approach]]
