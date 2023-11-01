@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID: orgntoe-contribute
+:END:
+
+#+TITLE: OrgNote contribution guide
+#+FILETAGS: :orgnote:system:contribute:wiki:
