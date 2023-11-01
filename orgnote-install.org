@@ -13,13 +13,24 @@ There is no PC version right no. Use https://org-note.com instead
 Download last release from [[https://github.com/Artawower/orgnote-client/releases][github page]]
 ** PWA
 First, navigate to the https://org-note.com in Chrome. Press the "three dot" icon in the upper right to open the menu. Select "Add to Home screen".
-[[./android-screen.png]]
+
+#+BEGIN_HTML
+<p align="center">
+    <img src="./android-screen.png" alt="unicorn icon" width="400px" style="margin: auto;" />
+</p>
+#+END_HTML
+
 
 * IOS
 ** Native
 There is no native IOS app right now.
 ** PWA
 First, navigate to the https://org-note.com in Safari. Press the "share" icon in the bottom center to open the menu. Select "Add to Home screen".
-[[./ios-screen.png]]
+
+#+BEGIN_HTML
+<p align="center">
+    <img src="./ios-screen.png" alt="unicorn icon" width="400px" style="margin: auto;" />
+</p>
+#+END_HTML
 
 
