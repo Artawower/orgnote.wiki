@@ -2,13 +2,13 @@
 :ID: orgnote-wiki
 :END:
 
-#+TITLE: About OrgNote.
+#+TITLE: What is OrgNote?
 #+DESCRIPTION: Everything about orgnote
 #+FILETAGS: :system:orgnote:wiki:
 #+PUBLISHED: true
 
 #+BEGIN_HTML
-<div class="text-center">
+<div style="text-align: center">
     <img src="./unicorn.png" alt="unicorn icon" width="120px" height="120px" style="margin: auto;" />
 </div>
 
@@ -29,7 +29,6 @@
 #+END_HTML
 
 
-* What is OrgNote?
 [[https://github.com/Artawower/orgnote][OrgNote]] - is a knowledge base based on [[https://www.orgroam.com/][Org roam]], a package for working with [[https://www.gnu.org/software/emacs/][GNU Emacs]].
 /The current version of the program is a prototype, it contains some bugs and is not stable enough/. Please be sympathetic :)
 
