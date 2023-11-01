@@ -9,7 +9,9 @@
 
 #+BEGIN_HTML
 <div style="text-align: center">
-    <img src="./unicorn.png" alt="unicorn icon" width="120px" height="120px" style="margin: auto;" />
+    <p align="center">
+        <img src="./unicorn.png" alt="unicorn icon" width="120px" height="120px" style="margin: auto;" />
+    </p>
 </div>
 
 <div class="flex rows gap-8 items-center justify-center">
