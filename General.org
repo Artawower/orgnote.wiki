@@ -9,25 +9,25 @@
 
 #+BEGIN_HTML
 <div style="text-align: center">
-    <p align="center">
-        <img src="./unicorn.png" alt="unicorn icon" width="120px" height="120px" style="margin: auto;" />
-    </p>
+  <p align="center">
+    <img src="./unicorn.png" alt="unicorn icon" width="120px" height="120px" style="margin: auto;" />
+  </p>
 </div>
 
-<div class="flex rows gap-8 items-center justify-center">
-  <a href="https://github.com/Artawower/orgnote" target="_blank" style="line-height: 0;">
-    <img class="block" alt="license" src="https://img.shields.io/github/license/artawower/orgnote" /> 
-  </a>
-  <a href="https://github.com/Artawower/orgnote" target="_blank" style="line-height: 0;">
-    <img class="block" alt="stars" src="https://badgen.net/github/stars/artawower/orgnote" />
-  </a>
-  <a href='https://www.paypal.me/darkawower' title='Paypal' target='_blank' style="line-height: 0;">
-    <img class="block" src='https://img.shields.io/badge/paypal-donate-blue.svg' alt='Buy Me A Coffee donate button' />
-  </a>
-  <a href='https://patreon.com/artawower' target='_blank' title='Donate to this project using Patreon' style="line-height: 0;">
-    <img class="block" src='https://img.shields.io/badge/patreon-donate-orange.svg' alt='Patreon donate button' />
-  </a>
-</div>
+<p align="center">
+    <a href="https://github.com/Artawower/orgnote" target="_blank" style="line-height: 0;">
+      <img class="block" alt="license" src="https://img.shields.io/github/license/artawower/orgnote" /> 
+    </a>
+    <a href="https://github.com/Artawower/orgnote" target="_blank" style="line-height: 0;">
+      <img class="block" alt="stars" src="https://badgen.net/github/stars/artawower/orgnote" />
+    </a>
+    <a href='https://www.paypal.me/darkawower' title='Paypal' target='_blank' style="line-height: 0;">
+      <img class="block" src='https://img.shields.io/badge/paypal-donate-blue.svg' alt='Buy Me A Coffee donate button' />
+    </a>
+    <a href='https://patreon.com/artawower' target='_blank' title='Donate to this project using Patreon' style="line-height: 0;">
+      <img class="block" src='https://img.shields.io/badge/patreon-donate-orange.svg' alt='Patreon donate button' />
+    </a>
+</p>
 #+END_HTML
 
 
