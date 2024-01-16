@@ -1,0 +1,58 @@
+:PROPERTIES:
+:ID: orgnote-sync
+:END:
+
+
+#+TITLE: OrgNote Sync.
+#+FILETAGS: :orgnote:sync:
+
+
+Right now synchronization is only available with the [[https://github.com/Artawower/orgnote-backend][orgnote-backend]] server. It can be self-hosted (/instructions will be added later/) or you can use public server - [[https://org-note.com]]
+* Syncing with orgnote server
+*** Get activation key
+In current state syncing available only to beta testers.
+- Visit [[https://about.org-note.com/]] to join the waitlis beta.
+- After a while, you will receive an email with an acivation link
+
+    /Active testers and open source developers will save their space forever after release./
+
+    By default you have 50Mb for your notes. And 300Mb for [[https://www.patreon.com/artawower][patreon]] supporters.
+
+    /If you don't get email in few days, check the spam directory or contact me via app.orgnote@gmail.com, be sure to put your waitlist email in the message./
+2. Open https://org-note.com (/or use own self-hosted server/)
+3. After you get activation key via email login into [[https://org-note.com]] via github.
+
+*** Get API key for third-party apps
+4. To use external third-party apps (like [[https://github.com/Artawower/orgnote.el][emacs]], or [[https://github.com/Artawower/orgnote-cli][cli]]) you need to have an *API* key
+   It can be generated on [[https://org-note.com/settings][settings page]] under =API= section or in mobile app. 
+
+   #+html: <img src="2024-01-17_01-23.png" alt="get api key, screenshot" />
+
+5. /If you are an Emacs user, check the [[https://github.com/Artawower/orgnote.el][this package for synchronization]]/
+
+*** Some notes about syncing via orgnote server.
+1. Right now is *no* GPG support. Your data is *not encrypted* on the server side.
+   /I'm working on it, but it's not ready yet./
+2. It's a *beta* test. It means we can lose your data on the server side (/They should be available locally, backup mechanism coming soon/)
+3. There is no ability to use *self-hosted* server with android app. (/It will be added later, if you are interested in this, add github issue or text me on the patreion/)
+
+* Github
+*Not implemented yet.*
+Will be implemented after Extensions API and GPG support. Check social medias for updates.
+#+html: <div align='center'>
+#+html: <span class='badge-patreon'>
+#+html: <a href='https://patreon.com/artawower' target='_blank' title='Donate to this project using Patreon'><img src='https://img.shields.io/badge/patreon-donate-orange.svg' alt='Patreon donate button' /></a>
+#+html: </span>
+#+html: <a href="https://twitter.com/org_note" target="_blank"><img src="https://img.shields.io/twitter/follow/org_note" alt="Twitter link" /></a>
+#+html: <a href="https://emacs.ch/@orgnote" target="_blank"><img src="https://img.shields.io/mastodon/follow/111357296398326501?domain=https%3A%2F%2Femacs.ch" alt="Mastodon link" /></a>
+#+html: <a href="https://discord.com/invite/SFpUb2vSDm" target="_blank"><img src="https://img.shields.io/discord/1161751315324604417" alt="Discord"></a>
+#+html: </div>
+
+
+* Files (android only)
+*Not implemented yet, low priority.*
+
+
+#+html: <div align='center'>
+#+html: <i>Is this instruction unclear? <a href="mailto:app.orgnote@gmail.com" target="_blank">Let me know</a></i>
+#+html: </div>

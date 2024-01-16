@@ -31,7 +31,7 @@
 #+END_HTML
 
 
-[[https://github.com/Artawower/orgnote][OrgNote]] - is a knowledge base based on [[https://www.orgroam.com/][Org roam]], a package for working with [[https://www.gnu.org/software/emacs/][GNU Emacs]].
+[[https://github.com/Artawower/orgnote][OrgNote]] - is a knowledge base based on [[https://www.orgroam.com/][Org-roam]], a package for working with [[https://www.gnu.org/software/emacs/][GNU Emacs]].
 /The current version of the program is a prototype, it contains some bugs and is not stable enough/. Please be sympathetic :)
 
 * Related links
