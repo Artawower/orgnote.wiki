@@ -2,5 +2,9 @@
 :ID: orgntoe-contribute
 :END:
 
-#+TITLE: OrgNote contribution guide
+#+TITLE: How to contribute?
 #+FILETAGS: :orgnote:system:contribute:wiki:
+
+
+
+* Contribute to core.

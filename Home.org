@@ -35,12 +35,16 @@
 /The current version of the program is a prototype, it contains some bugs and is not stable enough/. Please be sympathetic :)
 
 * Related links
-- [[https://github.com/Artawower/orgnote-backend][Org Note backend]] 
+- [[https://org-note.com/][Official website]]
+- [[https://github.com/Artawower/orgnote-client/releases][Download official application]] 
+- [[https://github.com/Artawower/orgnote-backend][Org Note backend]]
 - [[https://github.com/Artawower/orgnote-client][Org Note client]]
-- [[https://github.com/Artawower/orgnote-cli][CLI tool for notes synchronisation]]
-- [[https://github.com/Artawower/web-roam.el][Emacs package for note publishing.]] 
+- [[https://github.com/Artawower/orgnote-extensions][List of extensions and themes]]
+- [[https://github.com/Artawower/orgnote-api][Create your own plugin!]]
+- [[https://github.com/Artawower/orgnote-publisher][NPM binary package for note syncing]]
+- [[https://github.com/Artawower/orgnote.el][Emacs package for note synchronization.]] 
 - [[https://github.com/Artawower/org-mode-ast][Typescript abstract syntax tree for org mode.]] 
-- [[https://en.wikipedia.org/wiki/Zettelkasten][About Zettelkasten approach]]
+- [[https://en.wikipedia.org/wiki/Zettelkasten][About Zettelkasten approach]] 
 - [[https://discord.gg/SFpUb2vSDm][Discord server]] 
 
 * Manifesto
@@ -71,9 +75,9 @@ The main idea of the project is to provide full-fledged integration for OrgRoam 
 I have a bunch of plans to integrate org-mode into a mobile app, some of them require a lot of time and resources, some will just be plans.
 But the ideal program should include:
 
+- Extension API for syncing notes
 - Configuration through competent programming
 - Linking and executing blocks of src code
-- Support for extensions
 - CRDT support for seamless synchronization
 - Full support for all org mode primitives
 - Mobile notifications for your agenda
