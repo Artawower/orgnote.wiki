@@ -27,6 +27,7 @@
     <a href='https://patreon.com/artawower' target='_blank' title='Donate to this project using Patreon' style="line-height: 0;">
       <img class="block" src='https://img.shields.io/badge/patreon-donate-orange.svg' alt='Patreon donate button' />
     </a>
+  </div>
 </p>
 #+END_HTML
 
@@ -34,18 +35,6 @@
 [[https://github.com/Artawower/orgnote][OrgNote]] - is a knowledge base based on [[https://www.orgroam.com/][Org-roam]], a package for working with [[https://www.gnu.org/software/emacs/][GNU Emacs]].
 /The current version of the program is a prototype, it contains some bugs and is not stable enough/. Please be sympathetic :)
 
-* Related links
-- [[https://org-note.com/][Official website]]
-- [[https://github.com/Artawower/orgnote-client/releases][Download official application]] 
-- [[https://github.com/Artawower/orgnote-backend][Org Note backend]]
-- [[https://github.com/Artawower/orgnote-client][Org Note client]]
-- [[https://github.com/Artawower/orgnote-extensions][List of extensions and themes]]
-- [[https://github.com/Artawower/orgnote-api][Create your own plugin!]]
-- [[https://github.com/Artawower/orgnote-publisher][NPM binary package for note syncing]]
-- [[https://github.com/Artawower/orgnote.el][Emacs package for note synchronization.]] 
-- [[https://github.com/Artawower/org-mode-ast][Typescript abstract syntax tree for org mode.]] 
-- [[https://en.wikipedia.org/wiki/Zettelkasten][About Zettelkasten approach]] 
-- [[https://discord.gg/SFpUb2vSDm][Discord server]] 
 
 * Manifesto
 The main idea of the project is to provide full-fledged integration for OrgRoam for desktop, mobile apps and web interface (+pwa).
@@ -71,14 +60,3 @@ The main idea of the project is to provide full-fledged integration for OrgRoam 
   /You can freely use the *PWA* version for your apple devices right now.
 
 
-* Plans
-I have a bunch of plans to integrate org-mode into a mobile app, some of them require a lot of time and resources, some will just be plans.
-But the ideal program should include:
-
-- Extension API for syncing notes
-- Configuration through competent programming
-- Linking and executing blocks of src code
-- CRDT support for seamless synchronization
-- Full support for all org mode primitives
-- Mobile notifications for your agenda
-- Integration with third-party programs

@@ -2,9 +2,6 @@
 :ID: orgnote-installation
 :END:
 
-#+TITLE: How to install
-#+FILETAGS: :orgnote:system:installation:
-
 
 * PC
 There is no PC version right no. Use https://org-note.com instead

@@ -3,8 +3,6 @@
 :ID: how-to-write-first-extensions
 :END:
 
-#+TITLE: How to write own extension
-
 
 *Disclaimer!!!* /The provided API is currently in beta testing, it may be changed in the future!/
 

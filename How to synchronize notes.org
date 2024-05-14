@@ -1,0 +1,78 @@
+:PROPERTIES:
+:ID: orgnote-synchronization
+:END:
+
+*WARNING* synchronization is under development and could be unstable. Please, make backups of your notes before using it.
+
+
+Right now synchronization is only available with the [[https://github.com/Artawower/orgnote-backend][orgnote-backend]] server. It can be self-hosted (/instructions will be added later/) or you can use public server - [[https://org-note.com]]
+
+* Prerequisites
+1. Getting an API token for syncing notes
+
+Currently, it is in alpha testing, and you have the following options to obtain a subscription token:
+
+- Become an open-source contributor (contact us from your GitHub email at =app.orgnote@gmail.com=).
+- [[https://www.patreon.com/artawower/membership][Become my patron on Patreon]].
+- [[https://about.org-note.com][Join alpha test]] /The number of accounts is limited, priority to open source Developers./
+- Use a self-hosted solution (untested).
+
+Once approved, you will receive an email token (/not to be confused with an API token/) to activate your account (it could be in the spam folder).
+By default, you have 50Mb for your notes. And 300Mb for [[https://www.patreon.com/artawower][patreon]] supporters.
+
+
+After activation you will be able to use the API feature.
+For this:
+- Log in into your account from OrgNote app via github.
+- Open settings page and generate new API
+
+ #+html: <img src="release-api-token.png" alt="get api key, screenshot" />
+
+* Sync notes from CLI
+To sync notes, you need to have Node.js version 16 or higher.
+
+- Install [[https://github.com/Artawower/orgnote-cli][CLI tool for notes synchronisation]] from [[https://www.npmjs.com/package/orgnote-cli][npm]]
+#+BEGIN_SRC bash
+npm install -g orgnote-cli
+#+END_SRC
+ 
+- create =~/.config/orgnote/config.json= file with schema:
+   #+BEGIN_SRC json
+   [
+  {
+    "name": "User 1",
+    "remoteAddress": "https://org-note.com/api/v1",
+    "token": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+    "rootFolder": "~/tmp/org-roam",
+    "logPath": "~/tmp/logs/orgnote.log",
+    "encrypt": "gpgPassword",
+    "gpgPassword": "password"
+  },
+  {
+    "name": "Local development",
+    "remoteAddress": "http://localhost:8000/v1",
+    "token": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+    "rootFolder": "~/some/path/",
+    "backupDir": "/tmp/orgnote/backups",
+    "backupCount": 2
+  },
+  {
+    "name": "Remote development",
+    "remoteAddress": "http://<address>/api/v1",
+    "token": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    "rootFolder": "~/some/path/"
+  },
+]
+#+END_SRC
+
+*The full example of the config file could be found in the special repository [[https://github.com/Artawower/orgnote-cli][README]]*
+
+- Run =orgnote-cli sync --accountName "Local development"=
+* Sync from emacs
+1. [[https://github.com/Artawower/web-roam.el][install emacs package]]
+2. Install the CLI tools (as described in the previous step) and create config file
+3. M-x =orgnote-sync=
+
+
+* Sync notes via file system
+*Not implemented yet*
