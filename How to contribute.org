@@ -1,7 +1,0 @@
-:PROPERTIES:
-:ID: orgntoe-contribute
-:END:
-
-
-* Contribute to core.
-/Coming soon/
