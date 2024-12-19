@@ -75,4 +75,19 @@ npm install -g orgnote-cli
 
 
 * Sync notes via file system
+** Android
+1. Make sure you are using application from the [[https://github.com/Artawower/orgnote-client/releases][release page]].
+   Currently play market version does not support synchronization via file system.
+2. Grant permission to access the file system
+   #+html: <table>
+   #+html: <tr>
+   #+html: <td><img src="android-modal-permissions.png" alt="android modal permissions" /></td>
+   #+html: <td><img src="android-grant-permissions.png" alt="android grant permissions"></td>
+   #+html: </tr>
+   #+html: </table>
+ 3. Select folder for sync notes
+   #+html: <img src="android-select-folder.png" alt="android select folder">
+   
+** Ios
 *Not implemented yet*
+
