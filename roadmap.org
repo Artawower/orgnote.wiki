@@ -1,0 +1,13 @@
+:PROPERTIES:
+:ID: orgnote-roadmap
+:END:
+
+#+TITLE: Roadmap
+
+- [ ] Refactor, reengineer, and write tests for the client side
+- [ ] Develop a UI kit as an extension
+- [ ] Update the UI and build a Storybook with public components for external extensions
+- [ ] Build an iOS app
+- [ ] Research and integrate WebAssembly extensions
+- [ ] Change sync to use a simple file system
+- [ ] Enable publishing folders/notes as a blog
